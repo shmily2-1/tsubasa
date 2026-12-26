@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package faketcp carries tsubasa's UDP-style wire as a TCP flow, for paths
 // whose middleboxes discard UDP while passing TCP. Each tsubasa wire datagram is

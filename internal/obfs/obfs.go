@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package obfs is tsubasa's outer obfuscation. A datagram is XORed with a keystream of the
 // password's under a nonce of its own, so that no two share a fixed byte, and whoever has not

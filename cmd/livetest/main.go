@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command livetest is a throwaway transport benchmark over a real network path.
 // The server runs a tsubasa proxy on a scratch port, forwarding to a local UDP

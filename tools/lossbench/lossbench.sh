@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 #
 # A lossy long path on one Linux machine, and the same downloads and the same
 # UDP stream over it six ways: with no tunnel, through WireGuard (TCP with

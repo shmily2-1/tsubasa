@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package crypto is tsubasa's session layer: a one-round-trip authenticated key
 // exchange followed by an AEAD-sealed data channel. It is built from audited

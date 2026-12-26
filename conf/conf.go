@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package conf is tsubasa's zero-dependency configuration reader. It parses a
 // deliberately small, well-defined subset of TOML/INI so the project keeps its

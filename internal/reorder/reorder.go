@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package reorder puts the tunnel's inner datagrams back in the order they were sent in. A path
 // that spreads packets over several links hands them over out of order, and a TCP inside the

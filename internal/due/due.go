@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package due has something done when the first of many things is due, and
 // nothing while none is: in place of looking, every so often, for what has

@@ -19,7 +19,7 @@
     <summary>A UDP tunnel and VPN for lossy long-distance paths.</summary>
     <description>tsubasa carries UDP, or all IP traffic as a VPN, across paths that lose and reorder packets: forward error correction sized to the measured loss, retransmission of what correction cannot cover, several paths at once, outer obfuscation, and a post-quantum hybrid handshake. The package puts tsubasa-client, tsubasa-server, tsubasa-middle and tsubasa-tun on the PATH; tsubasa-tun (the VPN) needs Administrator.
 
-It is under the PolyForm Noncommercial License 1.0.0: free to use, change and pass on for any noncommercial purpose.</description>
+It is under the MIT License: free to use, change, pass on and sell for any purpose, commercial use included.</description>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />

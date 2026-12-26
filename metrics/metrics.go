@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package metrics serves a tsubasa client's measured path quality over HTTP, for
 // observability. It exposes a human-readable JSON snapshot at / and Prometheus

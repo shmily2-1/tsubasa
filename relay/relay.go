@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package relay is the deployable plumbing: a Server that terminates tsubasa
 // sessions and forwards their payloads to an upstream UDP service, and a Client

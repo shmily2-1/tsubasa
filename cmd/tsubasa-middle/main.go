@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command tsubasa-middle is a chained relay node: it terminates a downstream
 // tsubasa session (from a client or another middle) and, per session, originates

@@ -7,5 +7,5 @@ tsubasa-client and tsubasa-server carry one application's UDP (WireGuard's,
 for example); tsubasa-tun is the VPN, and as a server with -gateway it NATs
 its clients out with pf; tsubasa-middle relays a session on to the next hop.
 
-It is under the PolyForm Noncommercial License 1.0.0: free to use, change
-and pass on for any noncommercial purpose.
+It is under the MIT License: free to use, change, pass on and sell for any
+purpose, commercial use included.

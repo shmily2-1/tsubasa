@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 #
 # Build static (CGO-free) tsubasa binaries for Linux servers.
 # Usage: deploy/build-linux.sh [arch ...]   (default: amd64 arm64)

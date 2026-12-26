@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command tsubasa-client accepts plain UDP on a local port and tunnels it to a
 // tsubasa-server, reshaping every datagram to dodge the path's drop window. By

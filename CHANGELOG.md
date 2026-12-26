@@ -1832,9 +1832,8 @@ The first release candidate. Until now tsubasa was developed without
 releases; this is the point at which its wire protocol gets a number and a
 promise.
 
-It is released under the PolyForm Noncommercial License 1.0.0: free to use,
-change and pass on for any noncommercial purpose; commercial use needs a
-licence from the author (see the README).
+It is released under the MIT License: free to use, change, pass on and sell
+for any purpose, commercial use included (see the README).
 
 ### What 1.x promises
 

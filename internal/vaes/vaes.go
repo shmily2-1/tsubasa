@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package vaes is AES-256 in counter mode and in GCM with the processor's wide
 // AES instructions, four blocks to each or two, where the standard library's

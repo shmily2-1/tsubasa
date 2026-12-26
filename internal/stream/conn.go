@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package stream carries reliable, ordered byte streams over an unreliable
 // datagram channel: the tunnel's encrypted session. It lets one end take an

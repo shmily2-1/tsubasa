@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package sitestack answers strangers' flows to a fake-TCP server's port as
 // the site behind its look would: a userspace TCP stack (gVisor's) answers

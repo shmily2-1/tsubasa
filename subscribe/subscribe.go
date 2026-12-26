@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package subscribe handles tsubasa node share-links and subscriptions — the
 // dominant way people distribute and import proxy nodes. A node is encoded as a

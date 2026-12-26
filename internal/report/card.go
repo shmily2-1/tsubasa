@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package report turns tsubasa's live measurements into a "test while running"
 // scorecard: feed it a sample of each path's account once a second and, after a

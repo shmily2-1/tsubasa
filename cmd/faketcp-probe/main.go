@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command faketcp-probe validates the raw fake-TCP wire end to end (Linux, root):
 // a server echoes datagrams; a client completes the fake handshake, sends one, and

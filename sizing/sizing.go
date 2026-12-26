@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package sizing decides how an application frame must be chopped and/or padded
 // before it goes on the wire, so that no resulting UDP datagram lands inside a

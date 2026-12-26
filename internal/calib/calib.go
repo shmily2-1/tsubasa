@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package calib is tsubasa's self-calibration brain: a qbreak-style size sweep
 // running inside the data plane. The receiver asks its peer (via PROBEREQ) to

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command lossprobe measures what a UDP path — or a tunnel carried over one —
 // actually delivers at a controlled packet rate: loss, how that loss clusters

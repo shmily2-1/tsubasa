@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command tsubasa-server terminates tsubasa sessions and forwards their decrypted
 // UDP payloads to an upstream service (your real WireGuard/QUIC/game

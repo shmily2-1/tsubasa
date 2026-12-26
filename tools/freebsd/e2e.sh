@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# SPDX-License-Identifier: MIT
 #
 # tsubasa-tun end to end on FreeBSD, as root: a server on the host and a
 # client in a vnet jail, joined by an epair. Checks that the tunnel carries

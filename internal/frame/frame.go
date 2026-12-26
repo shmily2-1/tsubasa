@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package frame is the inner (encrypted) wire format of tsubasa. A frame is the
 // plaintext that goes inside the AEAD; because it is encrypted, the padding it

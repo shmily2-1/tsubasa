@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Command tsubasa-tun runs tsubasa in VPN mode: it opens a TUN interface and
 // carries the whole IP flow (TCP, UDP, ICMP) over the tsubasa wire, so you don't

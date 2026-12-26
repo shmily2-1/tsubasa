@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package cc is what one end knows of a path it sends on, and how fast it
 // sends on it. An Estimator is a path's account: every datagram sent on it

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // hellocap records what a browser sends first: it listens on a local UDP and
 // TCP port, answers nothing, and writes down every UDP datagram and the opening

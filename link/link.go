@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package link binds the layers -- sizing (how big each datagram may be), frame
 // (the inner format with hidden padding), fec (loss recovery) and crypto (the

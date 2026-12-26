@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package deadline is the read deadline of what is read from a channel. As a
 // socket's, it ends a read that is under way: when it passes, and at once when

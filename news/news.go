@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package news wakes whoever waits for something to have changed when it has,
 // in place of looking again every so often. Telling reads one word while nobody

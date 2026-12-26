@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package fec is tsubasa's forward-error-correction core: a generation-based
 // random linear code over GF(256). Source datagrams are sent verbatim

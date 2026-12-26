@@ -8,10 +8,9 @@ MAINTAINER=	{{MAINTAINER}}
 COMMENT=	UDP tunnel and VPN for lossy long-distance paths
 WWW=		https://github.com/AFK-in-RL/tsubasa
 
-LICENSE=	PolyForm-NC
-LICENSE_NAME=	PolyForm Noncommercial License 1.0.0
+LICENSE=	MIT
 LICENSE_FILE=	${WRKSRC}/LICENSE
-LICENSE_PERMS=	dist-mirror pkg-mirror auto-accept
+LICENSE_PERMS=	dist-mirror dist-sell pkg-mirror pkg-sell auto-accept
 
 USES=		go:modules
 USE_RC_SUBR=	tsubasa_tun

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// SPDX-License-Identifier: MIT
 
 // Package mimic shapes tsubasa's wire so that the start of a session looks like
 // a browser's. This file is the QUIC Initial packet protection of RFC 9001: the
