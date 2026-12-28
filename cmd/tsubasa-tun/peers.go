@@ -42,19 +42,15 @@ func loadPeers(path string) ([]relay.Peer, error) {
 	defer derived.Unlock()
 	keys := map[string][]byte{}
 	var fresh []string
-	peers, err := peersFromDoc(d, func(pw string) []byte {
+	if _, err := peersFromDoc(d, func(pw string) []byte {
 		if _, seen := keys[pw]; !seen {
 			if keys[pw] = known(pw); keys[pw] == nil {
 				fresh = append(fresh, pw)
 			}
 		}
 		return nil
-	})
-	if err != nil {
+	}); err != nil {
 		return nil, err
-	}
-	if len(peers) > relay.MaxClients {
-		return nil, fmt.Errorf("peers: %d clients, at most %d", len(peers), relay.MaxClients)
 	}
 	for i, k := range derivePSKs(fresh...) {
 		keys[fresh[i]] = k
