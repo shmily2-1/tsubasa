@@ -4,6 +4,7 @@ package relay
 
 import (
 	"context"
+	"crypto/sha256"
 	"fmt"
 	"log"
 	"net"
@@ -330,16 +331,19 @@ func TestPeersAreValidated(t *testing.T) {
 	if err := base.Validate(); err == nil {
 		t.Fatal("a config with neither a shared key nor peers validated")
 	}
-	many := base
-	for i := 0; i <= maxPeers; i++ {
-		many.Peers = append(many.Peers, Peer{Name: "p", PSK: crypto.DerivePSK(strings.Repeat("k", i+8))})
+	overOldLimit := base
+	for i := 0; i < 128; i++ {
+		sum := sha256.Sum256([]byte(fmt.Sprintf("peer-%d", i)))
+		overOldLimit.Peers = append(overOldLimit.Peers, Peer{Name: fmt.Sprintf("p%d", i), PSK: sum[:]})
+	}
+	if err := overOldLimit.Validate(); err != nil {
+		t.Fatalf("more than 64 peers must validate: %v", err)
 	}
 	for name, peers := range map[string][]Peer{
 		"two clients holding one address": {{Name: "a", PSK: a, AllowedIPs: prefixes("10.9.0.0/24")}, {Name: "b", PSK: b, AllowedIPs: prefixes("10.9.0.2/32")}},
 		"two peers with one key":          {{Name: "a", PSK: a}, {Name: "b", PSK: a}},
 		"a short key":                     {{Name: "a", PSK: a[:16]}},
 		"a prefix with host bits":         {{Name: "a", PSK: a, AllowedIPs: []netip.Prefix{netip.PrefixFrom(netip.MustParseAddr("10.9.0.2"), 24)}}},
-		"too many peers":                  many.Peers,
 	} {
 		bad := base
 		bad.Peers = peers

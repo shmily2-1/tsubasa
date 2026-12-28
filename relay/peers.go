@@ -47,15 +47,6 @@ type Peer struct {
 	node mesh.ID // the key is a node's (Mesh)
 }
 
-// MaxClients is how many clients with keys of their own a server takes, and
-// maxPeers the keys that makes with the shared one. A datagram that
-// authenticates under none of them is tried under each; what that may cost the
-// server in all is bounded by trialGate.
-const (
-	MaxClients = 64
-	maxPeers   = MaxClients + 1
-)
-
 // serverKey is one key a server accepts, and what a session under it may do.
 type serverKey struct {
 	name    string         // "" for the shared key
@@ -422,15 +413,6 @@ func containsAddr(prefixes []netip.Prefix, a netip.Addr) bool {
 
 // validatePeers checks Config.Peers against each other and the shared key.
 func (c Config) validatePeers() error {
-	clients := 0
-	for _, p := range c.Peers { // the nodes of a network are its map's to count
-		if p.node == (mesh.ID{}) {
-			clients++
-		}
-	}
-	if clients > maxPeers {
-		return fmt.Errorf("relay config: %d peers, at most %d", clients, maxPeers)
-	}
 	for i, p := range c.Peers {
 		if len(p.PSK) != crypto.PSKSize {
 			return fmt.Errorf("relay config: peer %q: PSK must be %d bytes, got %d", p.Name, crypto.PSKSize, len(p.PSK))
