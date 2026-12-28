@@ -1502,7 +1502,7 @@ Checked with real TUN devices in network namespaces: under a shared password
 the second client connected from the first one's address and the first one's
 connections timed out from then on; under `-peers` the attempt failed, the
 first client was undisturbed, and the server logged who had tried which
-address. Up to 64 clients. A datagram from an address the server has no
+address. There is no fixed client limit. A datagram from an address the server has no
 session with has to be tried under every key -- about 0.7 us a key on a
 desktop core, 46 us for 64 keys; with `-obfs`, about 0.1 us a key -- and anyone
 can send those, so the time that goes into what turns out to be no client's is
