@@ -11,7 +11,7 @@
 # out; then only the clients listed here are served. If it is given too, it keeps
 # working for any inner address not listed here.
 #
-# At most 64 clients. With -control, the server reads this file again when
+# There is no fixed client limit. With -control, the server reads this file again when
 # told, and with SIGHUP: write it anew (to a temporary file, then rename it
 # over this one) and say so. See docs/how-it-works.md, "Changing clients while
 # the server runs".

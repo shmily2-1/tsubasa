@@ -151,7 +151,7 @@ sudo tools/lossbench/lossbench.sh ./tsubasa-tun ./yamabiko
   at once where UDP is not answered.
 - **Is a full VPN.** `tsubasa-tun` carries all IP traffic on Linux, Windows
   and FreeBSD, and as a client on macOS; it can make the server an internet
-  gateway, and serves up to 64 clients, each with a password and addresses
+  gateway, and serves clients, each with a password and addresses
   of its own, who reach each other where the server says so
   (`-client-to-client`).
 - **Makes one network of your own machines.** From any of them, servers
